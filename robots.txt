@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://thecryptonightt-hub.github.io/mental-dynamics/sitemap.xml
+Sitemap: https://mentalfitnesscompany.com/sitemap.xml
