@@ -107,7 +107,20 @@
     @media (max-width:900px){.nav-links{display:none}.nav-links.open{display:flex;position:absolute;top:92px;left:0;right:0;background:var(--blue);flex-direction:column;align-items:flex-start;padding:20px 24px 28px;gap:16px}.menu-btn{display:block}.header-call{display:block}}
     @media (max-width:560px){.brand-logo{width:36px;height:36px;flex-basis:36px}.wordmark{font-size:16px}.brand-tag{font-size:8px}.header-call{font-size:14px;margin-right:6px}}
     @media (max-width:680px){.wrap{width:calc(100% - 40px)}.hero{padding:60px 0}.block{padding:64px 0}.feel-grid{grid-template-columns:1fr}.feel-item{padding:24px 0}.feel-item:nth-child(odd){border-right:0}.feel-item:nth-child(even){padding-left:0}.btn{width:100%}.cta-row{flex-direction:column;align-items:stretch}}
-</style>
+    /* Header overlap fix 2026-12-21: phone gets its own row on mobile, never over the logo */
+    @media (max-width:900px){
+      .nav-inner{height:auto;min-height:72px;flex-wrap:wrap;column-gap:10px;row-gap:0;padding:10px 0}
+      .brand-lockup{flex:1 1 auto;min-width:0}
+      .brand-names{min-width:0}
+      .brand-tag{white-space:normal;letter-spacing:.14em}
+      .menu-btn{order:2;flex:0 0 auto}
+      .header-call{order:3;flex:1 1 100%;margin:4px 0 2px 52px;font-size:15px}
+      .nav-links{top:100%}
+    }
+    @media (max-width:560px){
+      .header-call{margin-left:46px}
+    }
+  </style>
 </head>
 <body>
 
