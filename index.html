@@ -510,6 +510,19 @@
     .article-teaser h3 a:hover{text-decoration:underline}
     .blog-all{margin:36px 0 8px}
     .footer-links{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+      /* Header overlap fix 2026-12-21: phone gets its own row on mobile, never over the logo */
+    @media (max-width:900px){
+      .nav-inner{height:auto;min-height:72px;flex-wrap:wrap;column-gap:10px;row-gap:0;padding:10px 0}
+      .brand-lockup{flex:1 1 auto;min-width:0}
+      .brand-names{min-width:0}
+      .brand-tag{white-space:normal;letter-spacing:.14em}
+      .menu-btn{order:2;flex:0 0 auto}
+      .header-call{order:3;flex:1 1 100%;margin:4px 0 2px 52px;font-size:15px}
+      .nav-links{top:100%}
+    }
+    @media (max-width:560px){
+      .header-call{margin-left:46px}
+    }
   </style>
   <script type="application/ld+json">
   {
